@@ -18,14 +18,6 @@ Here's a paragraph with a [link](https://example.com).
 
 ### Subsections too
 
-I can add blockquotes:
+I can add blockquotes: {% include essay/feature/blockquote.html quote="This is a quotation" speaker="Someone Important" %}
 
-{% include essay/feature/blockquote.html
-   quote="This is a quotation"
-   speaker="Someone Important" %}
-
-And I can pull in the objects I've curated: 
-
-{% include essay/feature/aside.html
-   objectid="rosejournal001"
-   text="This is the example item that I added back when we did our metadata workshop." %}
+And I can pull in the objects I've curated: {% include essay/feature/aside.html objectid="rosejournal001" text="This is the example item that I added back when we did our metadata workshop." %}
